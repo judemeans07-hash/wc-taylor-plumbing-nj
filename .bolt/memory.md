@@ -2,8 +2,8 @@
 
 ## Product intent & audience
 
-- Single-page marketing site for Plumbing Emergency Service 24/7, a plumbing service based in Astoria, Queens, built from exported React/TSX files; goal is a working Vite preview and compliant, non-exaggerated marketing copy.
-- Audience: Queens homeowners needing fast plumbing help, primarily on mobile.
+- Single-page marketing site for W.C. Taylor & Son Plumbing Services, a plumbing service based in Ocean Township, Monmouth County, built from exported React/TSX files; goal is a working Vite preview and compliant, non-exaggerated marketing copy.
+- Audience: Monmouth County homeowners needing fast plumbing help, primarily on mobile.
 
 ## Brand personality & voice
 
@@ -18,17 +18,17 @@
 ## Decisions, constraints & rationale
 
 - 24/7 availability is confirmed by the client: top bar "Open 24/7 for Emergency Dispatch", hero stat "24/7 Service / Fast Local Response", contact/footer hours "Open 24/7 • 7 Days a Week". Per client, do **not** use "365 days a year" phrasing.
-- Business details (client-provided): Business name "Plumbing Emergency Service 24/7"; phone (917) 603-7751 (`tel:`/`sms:+19176037751`); address 25-81 34th St, Astoria, NY 11103.
-- Service area wording (client-corrected): only "Based in Astoria, Queens — Serving Astoria & Surrounding Queens Neighborhoods" — do **not** list specific neighborhoods (Long Island City, Sunnyside, Woodside, etc.) anywhere (footer, top bar, hero, contact, services intro).
+- Business details (client-provided): Business name "W.C. Taylor & Son Plumbing Services"; phone (732) 922-9204 (`tel:`/`sms:+17329229204`); address 18 Lambert Johnson Dr, Ocean Township, NJ 07712.
+- Service area wording (client-corrected): only "Based in Ocean Township, Monmouth County — Serving Ocean Township & Surrounding Monmouth County Neighborhoods" — do **not** list specific neighborhoods (Long Island City, Sunnyside, Woodside, etc.) anywhere (footer, top bar, hero, contact, services intro).
 - Services: 24/7 Emergency Plumbing, Rapid Drain Cleaning, Shower & Bathtub Clogs, Faucet & Fixture Replacement, Water Heater Repairs & Leak Detection (five service cards).
-- Rating badge/metrics: "4.8★ Rated (76 Google Reviews)" — client-provided, replaces old "5-Star Rated" claims.
-- Reviews section uses four exact real customer reviews (Wendy I., Orlando H., Ali B., Willie E., all "Verified Customer") — wording must stay intact.
+- Rating badge/metrics: "4.8★ Rated (19 Google Reviews)" — client-provided, replaces old "5-Star Rated" claims.
+- Reviews section uses four exact real customer reviews (Kat M., Mary M., Amy S., Alyssa M., all "Verified Customer") — wording must stay intact.
 - Review cards simplified: location/service/price tags removed in favor of name + "Verified Customer" label.
 - Removed per client (unverified claims): "Co-op & Building Friendly" box; "no hidden fees or surprise surcharges"; "experienced plumbers"; brownstones/commercial storefronts mentions; "doing the job right the first time"; citywide dispatch-team coordination. Replaced with modest wording (upfront estimates, careful, clean work).
-- HTML `<title>`: "Fast, Reliable Plumbing | Plumbing Emergency Service 24/7".
+- HTML `<title>`: "Fast, Reliable Plumbing | W.C. Taylor & Son Plumbing Services".
 - `website.json` businessName/websiteName updated to match.
 
 ## Open questions & assumptions
 
 - "Licensed & Insured" phrasing assumed acceptable; actual license details intentionally omitted from copy.
-- Actual full service area beyond Astoria is unknown; avoid naming specific neighborhoods unless client confirms.
+- Actual full service area beyond Ocean Township is unknown; avoid naming specific neighborhoods unless client confirms.

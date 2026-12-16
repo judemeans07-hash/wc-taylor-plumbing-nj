@@ -5,30 +5,30 @@ export default function Reviews() {
   const reviews = [
     {
       quote:
-        'Called at 2 AM with only about two hours before I had to leave the apartment for a trip. My husband and I were super stressed out, but Hector was great! He calmly asked questions on the phone, gave realistic estimates and was upfront about the high price due to the hour of the day, and came and worked promptly. Was very professional and I would call this service again.',
-      author: 'Wendy I.',
-      label: 'Verified Customer',
+        'Honest plumber who does great work for a fair price. He has done small jobs for us like clogged drains, and large jobs, like replacing a toilet, extending a gas line, and replacing a hot water heater, always on time and reasonably priced. Leave a message and he WILL get back to you.',
+      author: 'Kat M.',
+      label: '',
       featured: true,
     },
     {
       quote:
-        'Highly recommend Hector for any plumbing work. He’s always super responsive, quick to communicate, and consistently gives fair, reasonable pricing. A fast, honest, and reliable plumber is hard to find—Hector is definitely one of them.',
-      author: 'Orlando H.',
-      label: 'Verified Customer',
+        'Had a wonderful experience with Taylor Plumbing. I called for service in the morning, and left a message. My call was returned within two hours and service was provided the same day. I was very impressed. Fair and reasonable rates. I highly recommend.',
+      author: 'Mary M.',
+      label: '',
       featured: false,
     },
     {
       quote:
-        'Plumbing Emergency Services was by far one of the best plumbing corporations I’ve came across. They sent over Hector, one of the most helpful, straightforward individuals I’ve seen. If you need anything plumbing related without too much stress, call Plumbing Emergency Service.',
-      author: 'Ali B.',
-      label: 'Verified Customer',
+        'This is definitely the best plumber I’ve found. He is professional, punctual, clean, has reasonable prices and does perfect work!',
+      author: 'Amy S.',
+      label: '',
       featured: false,
     },
     {
       quote:
-        'I needed to have my bathroom faucet replaced. They came out within a few hours to give me an estimate for the replacement. The estimate was very reasonable. I was told they will begin the work next morning. They arrived on time and did professional work and cleaned up afterwards. Would definitely use them next time for my plumbing needs.',
-      author: 'Willie E.',
-      label: 'Verified Customer',
+        'Always Reliable and Honest. Does great work at fair prices.',
+      author: 'Alyssa M.',
+      label: '',
       featured: false,
     },
   ];
@@ -43,7 +43,7 @@ export default function Reviews() {
               Client Feedback
             </span>
             <h2 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-white">
-              Trusted by homeowners across Astoria & Queens.
+              Trusted by homeowners across Ocean Township & Monmouth County.
             </h2>
           </div>
           <div className="flex items-center gap-3 bg-slate-900/90 border border-white/10 px-5 py-3 rounded-lg shrink-0">
@@ -53,7 +53,7 @@ export default function Reviews() {
               ))}
             </div>
             <div className="h-4 w-[1px] bg-white/20" />
-            <span className="text-xs font-mono text-slate-300">4.8★ Rated (76 Google Reviews)</span>
+            <span className="text-xs font-mono text-slate-300">4.8★ Rated (19 Google Reviews)</span>
           </div>
         </div>
 

@@ -31,9 +31,9 @@ export default function Navbar() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
             </span>
-            <span className="text-slate-300 uppercase tracking-widest font-semibold text-[10px]">Queens Active Dispatch</span>
+            <span className="text-slate-300 uppercase tracking-widest font-semibold text-[10px]">Monmouth County Active Dispatch</span>
             <span className="hidden md:inline text-slate-500">|</span>
-            <span className="hidden md:inline text-slate-400">Based in Astoria, Queens — Serving Astoria & Surrounding Queens Neighborhoods</span>
+            <span className="hidden md:inline text-slate-400">Based in Ocean Township, Monmouth County — Serving Ocean Township & Surrounding Monmouth County Neighborhoods</span>
           </div>
           <div className="flex items-center gap-4 text-[11px]">
             <span className="hidden sm:inline text-slate-400">Upfront Estimates • Honest Pricing</span>
@@ -58,10 +58,10 @@ export default function Navbar() {
             </div>
             <div className="flex flex-col">
               <span className="font-display font-bold text-base lg:text-lg tracking-tight text-white flex items-center gap-1.5">
-                PLUMBING EMERGENCY SERVICE 24/7
+                W.C. Taylor & Son Plumbing Services
               </span>
               <span className="text-[10px] font-mono text-slate-400 uppercase tracking-widest -mt-1">
-                25-81 34th St • Astoria, Queens
+                25-81 34th St • Ocean Township, Monmouth County
               </span>
             </div>
           </a>
@@ -82,11 +82,11 @@ export default function Navbar() {
           {/* Call to action & Direct Phone */}
           <div className="hidden sm:flex items-center gap-3">
             <a
-              href="tel:+19176037751"
+              href="tel:+17329229204"
               className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-xs tracking-wide transition-all shadow-lg shadow-sky-500/20 active:scale-95"
             >
               <Phone className="w-3.5 h-3.5 fill-current" />
-              <span>(917) 603-7751</span>
+              <span>(732) 922-9204</span>
             </a>
           </div>
 
@@ -125,12 +125,12 @@ export default function Navbar() {
               ))}
               <div className="pt-2">
                 <a
-                  href="tel:+19176037751"
+                  href="tel:+17329229204"
                   onClick={() => setMobileMenuOpen(false)}
                   className="w-full flex items-center justify-center gap-3 py-3.5 rounded-lg bg-sky-500 text-slate-950 font-bold text-sm tracking-wide"
                 >
                   <Phone className="w-4 h-4 fill-current" />
-                  <span>(917) 603-7751</span>
+                  <span>(732) 922-9204</span>
                 </a>
               </div>
             </div>
