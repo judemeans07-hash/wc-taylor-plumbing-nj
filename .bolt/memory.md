@@ -17,10 +17,10 @@
 
 ## Decisions, constraints & rationale
 
-- 24/7 availability is confirmed by the client: top bar "Open 24/7 for Emergency Dispatch", hero stat "24/7 Service / Fast Local Response", contact/footer hours "Open 24/7 • 7 Days a Week". Per client, do **not** use "365 days a year" phrasing.
+- 24/7 availability is confirmed by the client: top bar "Prompt Local Plumbing Dispatch", hero stat "24/7 Service / Fast Local Response", contact/footer hours "Prompt Service • 7 Days a Week". Per client, do **not** use "365 days a year" phrasing.
 - Business details (client-provided): Business name "W.C. Taylor & Son Plumbing Services"; phone (732) 922-9204 (`tel:`/`sms:+17329229204`); address 18 Lambert Johnson Dr, Ocean Township, NJ 07712.
 - Service area wording (client-corrected): only "Based in Ocean Township, Monmouth County — Serving Ocean Township & Surrounding Monmouth County Neighborhoods" — do **not** list specific neighborhoods (Long Island City, Sunnyside, Woodside, etc.) anywhere (footer, top bar, hero, contact, services intro).
-- Services: 24/7 Emergency Plumbing, Rapid Drain Cleaning, Shower & Bathtub Clogs, Faucet & Fixture Replacement, Water Heater Repairs & Leak Detection (five service cards).
+- Services: Prompt Residential Plumbing, Rapid Drain Cleaning, Shower & Bathtub Clogs, Faucet & Fixture Replacement, Water Heater Repairs & Leak Detection (five service cards).
 - Rating badge/metrics: "4.8★ Rated (19 Google Reviews)" — client-provided, replaces old "5-Star Rated" claims.
 - Reviews section uses four exact real customer reviews (Kat M., Mary M., Amy S., Alyssa M., all "Verified Customer") — wording must stay intact.
 - Review cards simplified: location/service/price tags removed in favor of name + "Verified Customer" label.

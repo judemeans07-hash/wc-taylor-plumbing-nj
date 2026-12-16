@@ -23,7 +23,7 @@ export default function Services() {
   const capabilities = [
     {
       num: '01',
-      title: '24/7 Emergency Plumbing',
+      title: 'Prompt Residential Plumbing',
       description:
         'Rapid response for burst pipes, sudden leaks, overflowing fixtures, and no-water emergencies — day or night, across Ocean Township and the surrounding Monmouth County neighborhoods.',
       icon: AlertCircle,

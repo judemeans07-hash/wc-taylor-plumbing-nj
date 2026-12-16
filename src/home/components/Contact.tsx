@@ -103,7 +103,7 @@ export default function Contact() {
               <Clock className="w-4 h-4 text-sky-400 mt-1 shrink-0" />
               <div>
                 <p className="text-xs font-mono text-slate-400 uppercase tracking-wider">Hours of Operation</p>
-                <p className="text-sm font-semibold text-slate-200">Open 24/7 • 7 Days a Week</p>
+                <p className="text-sm font-semibold text-slate-200">Prompt Service • 7 Days a Week</p>
               </div>
             </div>
           </div>

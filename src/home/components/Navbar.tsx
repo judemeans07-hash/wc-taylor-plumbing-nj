@@ -37,7 +37,7 @@ export default function Navbar() {
           </div>
           <div className="flex items-center gap-4 text-[11px]">
             <span className="hidden sm:inline text-slate-400">Upfront Estimates • Honest Pricing</span>
-            <span className="text-amber-400/90 font-medium font-sans">Open 24/7 for Emergency Dispatch</span>
+            <span className="text-amber-400/90 font-medium font-sans">Prompt Local Plumbing Dispatch</span>
           </div>
         </div>
       </div>

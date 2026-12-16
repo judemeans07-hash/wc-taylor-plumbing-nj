@@ -47,7 +47,7 @@ export default function Hero() {
             transition={{ ...springTransition, delay: 0.2 }}
             className="font-display text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white leading-[1.08] mb-8"
           >
-            When your plumbing breaks down, we get there fast and get it fixed right.
+            Dependable residential plumbing, honest pricing, and workmanship built to last.
           </motion.h1>
 
           {/* Subtitle / Value proposition */}
